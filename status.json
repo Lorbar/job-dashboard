@@ -1,64 +1,64 @@
 {
- "checkedAt": "2026-12-17T18:49:57",
+ "checkedAt": "2026-12-18T18:38:55",
  "roles": {
   "apple-wifi-conn": {
    "state": "closed",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "HTTP 404"
   },
   "apple-wifi-sys": {
    "state": "closed",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "HTTP 404"
   },
   "eero-rf": {
    "state": "closed",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "empty page"
   },
   "marvell-sqa": {
    "state": "unknown",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "fetch error"
   },
   "mtk-sae": {
    "state": "unknown",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "HTTP 307"
   },
   "google-pixel": {
    "state": "unknown",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "JS-rendered or inconclusive"
   },
   "cisco-esc": {
    "state": "closed",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "HTTP 410"
   },
   "meta-wifi": {
    "state": "closed",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "HTTP 404"
   },
   "broadcom-fae": {
    "state": "unknown",
-   "checked": "2026-12-17T18:49:57",
-   "note": "HTTP 429"
+   "checked": "2026-12-18T18:38:55",
+   "note": "JS-rendered or inconclusive"
   },
   "nvidia-sysval": {
    "state": "unknown",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "JS-rendered or inconclusive"
   },
   "qcom-rf": {
    "state": "live",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "job text present"
   },
   "tesla-wireless": {
    "state": "unknown",
-   "checked": "2026-12-17T18:49:57",
+   "checked": "2026-12-18T18:38:55",
    "note": "HTTP 403"
   }
  },
